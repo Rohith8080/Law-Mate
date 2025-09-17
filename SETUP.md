@@ -48,7 +48,28 @@ E:/project/Law-Mate-main/Law-Mate-main/.venv/Scripts/streamlit.exe run app.py
 - Online mode using Google Gemini AI
 - RAG (Retrieval Augmented Generation) for accurate responses
 
+## Git Setup (Optional):
+If you want to push changes to your GitHub repository:
+
+```powershell
+# Initialize git repository (if not already done)
+git init
+
+# Add remote origin
+git remote add origin https://github.com/Rohith8080/Law-Mate.git
+
+# Add all files
+git add .
+
+# Commit changes
+git commit -m "Updated Law-Mate with fixes and improvements"
+
+# Push to GitHub
+git push origin main
+```
+
 ## Note:
 - The app requires an internet connection for the Google Generative AI API
 - Offline mode is mentioned but not fully implemented yet
 - Make sure your API key has sufficient credits
+- All dependencies are installed and configured
